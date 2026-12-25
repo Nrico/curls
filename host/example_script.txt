@@ -1,0 +1,10 @@
+blink 0
+closeup 1
+step 60
+expr 2
+step 45
+shot /tmp/laughing.ppm
+closeup 0
+action 5
+step 20
+shot /tmp/hop.ppm
