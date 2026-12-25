@@ -2,7 +2,7 @@
 
 # Curls
 
-A little guy with big hair who lives on a LOLIN S3 Mini Pro. He looks around, stretches, dances and has moods, all by himself.
+A little guy with big hair who lives on a LOLIN S3 Mini Pro. He looks around, stretches, dances and has moods, all by himself. Curls is based on his maker.
 
 **No phone needed.** Everything happens on the board. There's no Wi-Fi, no Bluetooth, no app and no account. Give him USB power and he gets on with his day.
 
